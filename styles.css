@@ -95,12 +95,6 @@ h1 {
   letter-spacing: -.015em;
 }
 
-.lead {
-  margin: 0;
-  font-size: clamp(1rem, 2.2vw, 1.1rem);
-  color: var(--muted);
-}
-
 .estado {
   margin: 1.35rem 0 0;
   font-size: .95rem;
@@ -174,27 +168,6 @@ main {
   height: auto;
   opacity: .6;
   pointer-events: none;
-}
-
-/* Los dos del encabezado, flotando despacio. */
-.bichos {
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
-  gap: .5rem;
-  margin: 1.1rem 0 0;
-}
-
-.bichos img {
-  display: block;
-  animation: flotar 4.2s ease-in-out infinite;
-}
-
-.bichos img + img { animation-delay: 1.4s; }
-
-@keyframes flotar {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-4px); }
 }
 
 .dialogo-bicho {
@@ -394,8 +367,7 @@ dialog::backdrop { background: rgba(3, 8, 13, .72); }
 
 @media (prefers-reduced-motion: reduce) {
   * { transition-duration: .01ms !important; }
-  body::before,
-  .bichos img { animation: none; }
+  body::before { animation: none; }
   .door,
   .door.is-open,
   .door.is-today { animation: none !important; }

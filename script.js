@@ -160,7 +160,7 @@ function cuantasDisponibles() {
 function textoEstado(disponibles) {
   if (ahora() < fechaDeApertura(1)) {
     const faltan = diasHasta(fechaDeApertura(1));
-    return faltan === 1 ? 'Empieza mañana. Ya casi.' : 'Empieza en ' + faltan + ' días. Paciencia.';
+    return faltan === 1 ? 'Empieza mañana. Ya casi.' : 'Empieza en ' + faltan + ' días. Paciencia morsita.';
   }
 
   if (disponibles >= ideas.length) {
