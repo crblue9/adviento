@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>24 días para Navidad</title>
+  <meta name="description" content="Un calendario de adviento con 24 casillas que se abren una cada día de diciembre.">
+  <meta name="theme-color" content="#080f17">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="24 días para Navidad">
+  <meta property="og:description" content="Una casilla cada mañana de diciembre. Escritas para ti, aunque estemos lejos.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#calendario">Saltar al calendario</a>
+
+  <header class="intro">
+    <p class="eyebrow" id="mes">Diciembre de 2026</p>
+    <h1>24 días para Navidad</h1>
+    <p class="lead">Una casilla cada mañana de diciembre. Escritas para ti, aunque estemos lejos.</p>
+    <p class="bichos" aria-hidden="true">
+      <img src="pato.svg" alt="" width="46" height="46">
+      <img src="rana.svg" alt="" width="42" height="42">
+    </p>
+    <p class="estado" id="estado" role="status"></p>
+  </header>
+
+  <main id="calendario">
+    <h2 class="sr-only">Las 24 casillas</h2>
+    <div class="grid" id="grid"></div>
+    <noscript><p class="hint">Este calendario necesita JavaScript para abrir las casillas.</p></noscript>
+  </main>
+
+  <dialog id="dia" aria-labelledby="dia-titulo">
+    <form method="dialog" class="dialogo">
+      <img id="dia-bicho" class="dialogo-bicho" src="" alt="" hidden>
+      <h2 id="dia-titulo"></h2>
+      <figure class="dialogo-foto" id="dia-foto-caja" hidden>
+        <img id="dia-foto" alt="" decoding="async">
+      </figure>
+      <p id="dia-texto"></p>
+      <div class="dialogo-cancion" id="dia-cancion" hidden>
+        <p class="cancion-titulo" id="dia-cancion-titulo"></p>
+        <iframe id="dia-spotify" title="Reproductor de Spotify" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture" hidden></iframe>
+        <audio id="dia-audio" controls hidden></audio>
+        <a id="dia-cancion-link" href="#" target="_blank" rel="noopener" hidden></a>
+      </div>
+      <button class="cerrar" value="cerrar">Cerrar</button>
+    </form>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

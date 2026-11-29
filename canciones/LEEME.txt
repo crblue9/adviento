@@ -1,0 +1,38 @@
+Canciones y audios del calendario.
+
+A) SPOTIFY (lo más rápido)
+   1. En Spotify, en la canción: botón "···" > Compartir > Copiar enlace.
+      Queda algo como:
+      https://open.spotify.com/track/0tgVpDi06FyKpA1z0VMD4v?si=abc123
+   2. En adviento/script.js, dentro de MEDIA:
+
+      const MEDIA = {
+        1: { cancion: { titulo: 'Perfect · Ed Sheeran',
+                        enlace: 'https://open.spotify.com/track/0tgVpDi06FyKpA1z0VMD4v',
+                        sitio: 'Spotify' } }
+      };
+
+   3. Ya está. El enlace se convierte solo en reproductor dentro del
+      diálogo, con play y todo. Vale también álbum, playlist y podcast:
+      solo cambia /track/ por /album/, /playlist/ o /episode/.
+
+   El "?si=..." sobra, se puede dejar o quitar. También funciona el
+   enlace que llega con /intl-es/ delante.
+
+   Ojo: el reproductor necesita internet y que ella tenga sesión de
+   Spotify en el navegador para oír la canción entera. Sin sesión,
+   Spotify reproduce 30 segundos y ofrece registrarse. Si abres el
+   archivo con doble clic (file://) el reproductor puede no cargar;
+   con la web publicada sí.
+
+B) UN ARCHIVO TUYO (nota de voz o mp3)
+   Guarda el audio aquí, por ejemplo 07.mp3, y enlázalo:
+
+      const MEDIA = {
+        7: { audio: 'canciones/07.mp3', cancion: { titulo: 'Escúchame esto' } }
+      };
+
+   Sale un reproductor con controles, sin depender de internet.
+
+Puedes combinar foto, Spotify y audio en el mismo día. Lo que no
+pongas, no aparece.

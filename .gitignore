@@ -1,0 +1,8 @@
+# Originales sin optimizar: la web solo usa fotos/optimizadas/
+fotos/*
+!fotos/optimizadas/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
