@@ -49,7 +49,7 @@ const ideas = [
   "Cada día que hablamos me quedo con ganas de un rato más.",
   "Si esto fuera una carta, aquí iría un beso.",
   "Te quiero con la calma de saber que estás, aunque estés lejos.",
-  "Tengo una foto tuya en la cabeza desde hace días y no me la quiero quitar.",
+  "Otro mes más contigo haciéndome la persona más feliz del mundo, te amo princesa.",
   "Nada me sale igual cuando no estás. Ni el café.",
   "Mitad del calendario y ya te he escrito cosas que no le he dicho a nadie.",
   "Contigo no tengo que explicar nada: se entiende solo.",
